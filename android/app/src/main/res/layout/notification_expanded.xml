@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="12dp"
+    android:background="#FF0F0F1A">
+
+    <!-- Status Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginBottom="8dp">
+
+        <ImageView
+            android:layout_width="18dp"
+            android:layout_height="18dp"
+            android:src="@android:drawable/presence_online"
+            android:id="@+id/status_icon" />
+
+        <TextView
+            android:id="@+id/tv_status"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="ESP32 Controller"
+            android:textColor="#FF00E5FF"
+            android:textSize="13sp"
+            android:textStyle="bold"
+            android:layout_marginStart="8dp" />
+
+        <TextView
+            android:id="@+id/tv_uptime"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Uptime: 0s"
+            android:textColor="#FF80CBC4"
+            android:textSize="11sp"
+            android:fontFamily="monospace" />
+    </LinearLayout>
+
+    <!-- LED Status Dots Row -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="8dp">
+
+        <TextView
+            android:id="@+id/led_status_0"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="GP40 ○"
+            android:textColor="#FF666666"
+            android:textSize="10sp"
+            android:fontFamily="monospace"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/led_status_1"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="GP41 ○"
+            android:textColor="#FF666666"
+            android:textSize="10sp"
+            android:fontFamily="monospace"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/led_status_2"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="GP42 ○"
+            android:textColor="#FF666666"
+            android:textSize="10sp"
+            android:fontFamily="monospace"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/led_status_3"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="GP43 ○"
+            android:textColor="#FF666666"
+            android:textSize="10sp"
+            android:fontFamily="monospace"
+            android:gravity="center" />
+
+        <TextView
+            android:id="@+id/led_status_4"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="GP44 ○"
+            android:textColor="#FF666666"
+            android:textSize="10sp"
+            android:fontFamily="monospace"
+            android:gravity="center" />
+    </LinearLayout>
+
+    <!-- Button Row 1: All ON, All OFF, Blink Toggle -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="4dp">
+
+        <Button
+            android:id="@+id/btn_all_on"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:text="ALL ON"
+            android:textColor="#FFFFD54F"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            android:background="@android:color/transparent"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btn_all_off"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:text="ALL OFF"
+            android:textColor="#FFB0BEC5"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            android:background="@android:color/transparent"
+            android:layout_marginEnd="4dp" />
+
+        <Button
+            android:id="@+id/btn_blink"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:text="⚡ BLINK"
+            android:textColor="#FF69F0AE"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            android:background="@android:color/transparent" />
+    </LinearLayout>
+
+    <!-- Button Row 2: Toggle individual LEDs -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <Button
+            android:id="@+id/btn_led_0"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:text="LED 0"
+            android:textColor="#FF448AFF"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            android:background="@android:color/transparent"
+            android:layout_marginEnd="2dp" />
+
+        <Button
+            android:id="@+id/btn_led_1"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:text="LED 1"
+            android:textColor="#FF448AFF"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            android:background="@android:color/transparent"
+            android:layout_marginEnd="2dp" />
+
+        <Button
+            android:id="@+id/btn_led_2"
+            android:layout_width="0dp"
+            android:layout_height="32dp"
+            android:layout_weight="1"
+            android:text="LED 2"
+            android:textColor="#FF448AFF"
+            android:textSize="9sp"
+            android:textStyle="bold"
+            android:background="@android:color/transparent" />
+    </LinearLayout>
+</LinearLayout>

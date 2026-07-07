@@ -1,0 +1,16 @@
+
+# FVM Version Cache
+.fvm/
+
+# Flutter/Dart generated files
+.dart_tool/
+build/
+
+# IDE/project-local files
+.idea/
+*.iml
+
+# Android/Gradle generated files
+android/.gradle/
+android/local.properties
+android/app/build/
